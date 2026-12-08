@@ -3,7 +3,7 @@ Raspberry Pi 4 TV setup docs and configuration.
 
 ## Hardware
 - Raspberry Pi 4 Model B 4 GB RAM computer
-- 1050 p 50 Hz TV with a HDMI port
+- JVC LT-37A80ZU TV 1366 × 768 (16 : 9)
 - Official Pi 4 USB-C power supply, EU plug, 5.1 V / 3 A
 - Micro-HDMI → full-size HDMI cable, 1 m
 - Official Raspberry Pi 4 plastic case
@@ -13,6 +13,14 @@ Raspberry Pi 4 TV setup docs and configuration.
 An existing USB SSD can be useful later, but introduces an adapter, power 
 demand and another compatibility variable. A bus-powered hard disk may need 
 a powered hub.
+
+The specific TV crops the image. (It doesn't even support PC
+HDMI connections officially, but it is a 2006 model, so who knows.)
+On the default 1280×720 resolution TV zoom does not work and
+we get the perfect fit with:
+```sh
+sudo modetest -M vc4   -w 35:"left margin":45   -w 35:"right margin":55   -w 35:"top margin":24   -w 35:"bottom margin":30
+``` 
 
 ## Software
 ### OS
