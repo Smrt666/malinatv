@@ -5,7 +5,7 @@ After=display-manager.service graphical.target
 
 [Service]
 Type=oneshot
-ExecStart=/home/malina/malinatv/config/display/apply-hdmi-margins.sh
+ExecStart=/bin/sh /home/malina/malinatv/config/display/apply-hdmi-margins.sh
 TimeoutStartSec=120
 
 [Install]
